@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+    background-color: #f4f4f4;
+}
+
+#heading {
+    color: #333;
+}
+
+#bulb {
+    width: 200px;
+    height: auto;
+    transition: 0.3s ease;
+}
+
+btn {
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
